@@ -1,0 +1,38 @@
+Introduction to Machine Learning
+
+Machine learning is a subset of artificial intelligence that enables systems to learn and improve from experience without being explicitly programmed. It focuses on developing computer programs that can access data and use it to learn for themselves.
+
+Types of Machine Learning
+
+Supervised Learning involves training a model on labeled data, where the algorithm learns to map inputs to outputs. Examples include classification (spam detection, image recognition) and regression (house price prediction).
+
+Unsupervised Learning works with unlabeled data and tries to find hidden patterns or intrinsic structures. Common techniques include clustering (k-means, DBSCAN) and dimensionality reduction (PCA, t-SNE).
+
+Reinforcement Learning is about training agents to make sequences of decisions by rewarding desired behaviors. It is widely used in robotics, game AI (like AlphaGo), and autonomous vehicles.
+
+Common Algorithms
+
+Decision Trees are flowchart-like structures that split data based on feature values. They are easy to interpret and visualize.
+
+Random Forest is an ensemble of decision trees that improves accuracy by reducing overfitting. It works by averaging the predictions of multiple trees.
+
+Support Vector Machines (SVM) find the optimal hyperplane that best separates classes in high-dimensional space. They are effective for both classification and regression tasks.
+
+Neural Networks are computing systems inspired by the human brain, consisting of layers of interconnected nodes. Deep neural networks with many layers power modern AI breakthroughs.
+
+Model Evaluation
+
+Key metrics for evaluating ML models include:
+- Accuracy: percentage of correct predictions
+- Precision: how many selected items are relevant
+- Recall: how many relevant items are selected
+- F1 Score: harmonic mean of precision and recall
+- ROC-AUC: measures classifier performance across thresholds
+
+Overfitting and Underfitting
+
+Overfitting occurs when a model learns the training data too well, including noise, and performs poorly on new data. Underfitting happens when a model is too simple to capture patterns. The goal is to find the right balance — good generalization.
+
+Applications of Machine Learning
+
+Machine learning is used across industries including healthcare (disease diagnosis), finance (fraud detection), retail (recommendation systems), transportation (self-driving cars), and natural language processing (chatbots, translation).
